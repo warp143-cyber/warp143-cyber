@@ -10,9 +10,9 @@ Three months ago, I migrated most of my codebase to **Rust** for its speed and e
 
 Well, apparently I did.
 
-I recently discovered **Blood**, a new programming language that caught my curiosity. So naturally, I decided to build something with it.
+I recently discovered **Blood**, a new programming language that caught my curiosity.
 
-🩸 **[BloodyPDF](https://github.com/warp143-cyber/bloodypdf)** — an offline PDF toolkit born out of my frustration with file upload limits.
+🩸 I’m building **[BloodyPDF](https://github.com/warp143-cyber/bloodypdf)**, an offline PDF toolkit born out of my frustration with file upload limits, and I’d love to collaborate with others on this or other Blood projects.
 
 I'm self-taught, endlessly curious, and fascinated by how far one person can go with AI and a good idea.
 
